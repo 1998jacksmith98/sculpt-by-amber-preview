@@ -116,7 +116,7 @@ body {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: clamp(25px, 3.1vw, 48px);
+  gap: clamp(16px, 2.5vw, 40px);
   font-size: 14px;
   font-weight: 550;
 }
@@ -175,6 +175,7 @@ body {
 
 .mobile-sheet {
   width: min(88vw, 370px);
+  overflow-y: auto;
   padding: 31px 24px;
 }
 
@@ -661,6 +662,76 @@ h2 {
   line-height: 1.65;
 }
 
+.picks {
+  padding-block: clamp(46px, 5.5vw, 80px);
+  border-top: 1px solid var(--line);
+  background: #efefe6;
+}
+
+.picks-inner {
+  max-width: 1120px;
+}
+
+.picks h2 {
+  font-size: clamp(53px, 5.1vw, 76px);
+}
+
+.affiliate-disclosure strong {
+  display: block;
+  color: var(--ink);
+}
+
+.picks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 26px);
+  margin-top: clamp(24px, 3.3vw, 40px);
+}
+
+.pick-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(16px, 2.1vw, 28px);
+  padding-bottom: 5px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fcfbf6;
+}
+
+.pick-category {
+  margin-bottom: 10px;
+  color: var(--accent);
+}
+
+.pick-card h3 {
+  font-size: clamp(27px, 3.1vw, 42px);
+  letter-spacing: -.05em;
+  line-height: 1.1;
+}
+
+.pick-code {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-block: 10px 19px;
+  color: var(--muted-ink);
+  font-size: 13px;
+}
+
+.pick-code code {
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: var(--sage);
+  color: var(--forest);
+  font-weight: 650;
+  letter-spacing: .03em;
+}
+
+.pick-card .card-link {
+  margin-top: auto;
+}
+
 .contact {
   padding-block: clamp(52px, 7vw, 95px);
   border-block: 1px solid var(--line);
@@ -826,7 +897,8 @@ h2 {
 
   .class-grid,
   .about-inner,
-  .faq {
+  .faq,
+  .picks-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

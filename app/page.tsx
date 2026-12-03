@@ -3,7 +3,7 @@ import Image from "next/image";
 import { MobileNav } from "@/components/mobile-nav";
 import { buttonVariants } from "@/components/ui/button";
 import { getStructuredData } from "@/lib/seo";
-import { emailLink, sections, site } from "@/lib/site";
+import { affiliatePicks, emailLink, sections, site } from "@/lib/site";
 
 const faqs = [
   {
@@ -206,10 +206,35 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="picks" id="picks" aria-labelledby="picks-title">
+          <div className="wrap picks-inner">
+            <div className="section-lead">
+              <p className="eyebrow"><span className="section-index">04</span> Brand partners</p>
+              <h2 id="picks-title">Amber’s <em>picks.</em></h2>
+              <p className="affiliate-disclosure">
+                <strong>Ad · Affiliate links</strong>
+                <span>Amber may earn a commission on qualifying purchases made through these links or with her codes.</span>
+              </p>
+            </div>
+            <ul className="picks-grid" role="list">
+              {affiliatePicks.map(({ name, category, code, url }) => (
+                <li className="pick-card" key={name}>
+                  <p className="eyebrow pick-category">{category}</p>
+                  <h3>{name}</h3>
+                  <p className="pick-code">Code <code>{code}</code></p>
+                  <a className="card-link" href={url} rel="sponsored">
+                    Shop {name} <ArrowUpRight aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="contact" id="contact" aria-labelledby="contact-title">
           <div className="wrap contact-inner">
             <div>
-              <p className="eyebrow"><span className="section-index">04</span> Take the next step</p>
+              <p className="eyebrow"><span className="section-index">05</span> Take the next step</p>
               <h2 id="contact-title">See you <em>in class.</em></h2>
               <p>Ready to book? Check the timetable. If you have a question first, send Amber a note.</p>
             </div>

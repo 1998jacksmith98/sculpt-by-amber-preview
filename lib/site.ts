@@ -18,6 +18,29 @@ export const sections = [
   { label: "Classes", href: "#classes" },
   { label: "Meet Amber", href: "#about" },
   { label: "FAQs", href: "#faqs" },
+  { label: "Amber’s picks", href: "#picks" },
+] as const;
+
+// Keep the original tracking URLs from brand/AFFILIATES.md, not the merchant redirects.
+export const affiliatePicks = [
+  {
+    name: "Oner Active",
+    category: "Activewear",
+    code: "SCULPTBYAMBER",
+    url: "https://oner.shop/sculptbyamber",
+  },
+  {
+    name: "HelloFresh UK",
+    category: "Recipe boxes",
+    code: "HFRESHUK126",
+    url: "https://go.tano.ai/r/K7yRWzlV",
+  },
+  {
+    name: "NEOM Wellbeing",
+    category: "Home & wellbeing",
+    code: "AMBER20",
+    url: "https://go.neomwellbeing.com/r/3LeNgeDQ",
+  },
 ] as const;
 
 export function emailLink(subject?: string) {
