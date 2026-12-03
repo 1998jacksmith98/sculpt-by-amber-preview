@@ -1,9 +1,12 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Mail, MapPin, Plus } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, LockKeyhole, Mail, MapPin, Plus } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { MobileNav } from "@/components/mobile-nav";
 import { buttonVariants } from "@/components/ui/button";
+import { Wordmark } from "@/components/wordmark";
+import { isLibraryDemoEnabled } from "@/lib/library-session";
 import { getStructuredData } from "@/lib/seo";
-import { affiliatePicks, emailLink, sections, site } from "@/lib/site";
+import { affiliatePicks, emailLink, libraryLink, sections, site } from "@/lib/site";
 
 const faqs = [
   {
@@ -32,36 +35,63 @@ function Spark({ className }: { className?: string }) {
   );
 }
 
-function Wordmark() {
-  return <a className="wordmark" href="#top" aria-label="Sculpt by Amber — top of page">sculpt <em>by amber</em><span>.</span></a>;
-}
-
-function SiteHeader() {
+function SiteHeader({ showLibrary }: { showLibrary: boolean }) {
+  const nav = showLibrary ? [...sections, libraryLink] : sections;
   return (
-    <header className="site-header">
+    <header className={`site-header${showLibrary ? " site-header-with-library" : ""}`}>
       <div className="wrap header-inner">
         <Wordmark />
         <nav className="desktop-nav" aria-label="Main">
           {sections.map(({ href, label }) => <a key={href} href={href}>{label}</a>)}
+          {showLibrary && (
+            <Link className="nav-library" href={libraryLink.href} prefetch={false}>
+              <LockKeyhole aria-hidden="true" size={13} /> {libraryLink.label}
+            </Link>
+          )}
         </nav>
         <div className="header-actions">
           <a className={`${buttonVariants({ variant: "outline" })} pill header-cta`} href="#classes">
             Find a class <ArrowUpRight aria-hidden="true" />
           </a>
-          <MobileNav />
+          <MobileNav sections={nav} />
         </div>
       </div>
     </header>
   );
 }
 
+function LibraryTeaser() {
+  return (
+    <section className="wrap library-feature" id="online" aria-labelledby="online-title">
+      <div className="library-feature-copy section-lead">
+        <p className="eyebrow"><span className="section-index">03</span> The online studio</p>
+        <h2 id="online-title">Pilates on <em>your time.</em></h2>
+        <p>Make space for movement wherever you are. Preview Amber’s on-demand video library, with short reformer demos and a look at how she puts a class together.</p>
+        <Link className={`${buttonVariants()} pill`} href={libraryLink.href} prefetch={false}>
+          Explore the library <ArrowUpRight aria-hidden="true" />
+        </Link>
+      </div>
+      <div className="library-feature-photo">
+        <Image
+          src="/images/library/reformer-class-plan.webp"
+          alt="Amber demonstrates a seated exercise on the reformer"
+          fill
+          sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 46vw, 550px"
+        />
+        <span className="image-label"><LockKeyhole aria-hidden="true" size={13} /> Member library preview</span>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   const structuredData = getStructuredData();
+  const showLibrary = isLibraryDemoEnabled();
 
   return (
     <div id="top">
       <a className="skip-link" href="#main">Skip to content</a>
-      <SiteHeader />
+      <SiteHeader showLibrary={showLibrary} />
       <main id="main">
         <section className="wrap hero" aria-labelledby="hero-title">
           <div className="hero-copy">
@@ -190,9 +220,11 @@ export default function Home() {
           </div>
         </section>
 
+        {showLibrary && <LibraryTeaser />}
+
         <section className="wrap faq section" id="faqs" aria-labelledby="faq-title">
           <div className="section-lead">
-            <p className="eyebrow"><span className="section-index">03</span> Good to know</p>
+            <p className="eyebrow"><span className="section-index">{showLibrary ? "04" : "03"}</span> Good to know</p>
             <h2 id="faq-title">Before <em>you go.</em></h2>
             <p>A few things to know before your first class.</p>
           </div>
@@ -209,7 +241,7 @@ export default function Home() {
         <section className="picks" id="picks" aria-labelledby="picks-title">
           <div className="wrap picks-inner">
             <div className="section-lead">
-              <p className="eyebrow"><span className="section-index">04</span> Brand partners</p>
+              <p className="eyebrow"><span className="section-index">{showLibrary ? "05" : "04"}</span> Brand partners</p>
               <h2 id="picks-title">Amber’s <em>picks.</em></h2>
             </div>
             <ul className="picks-grid" role="list">
@@ -230,7 +262,7 @@ export default function Home() {
         <section className="contact" id="contact" aria-labelledby="contact-title">
           <div className="wrap contact-inner">
             <div>
-              <p className="eyebrow"><span className="section-index">05</span> Take the next step</p>
+              <p className="eyebrow"><span className="section-index">{showLibrary ? "06" : "05"}</span> Take the next step</p>
               <h2 id="contact-title">See you <em>in class.</em></h2>
               <p>Ready to book? Check the timetable. If you have a question first, send Amber a note.</p>
             </div>

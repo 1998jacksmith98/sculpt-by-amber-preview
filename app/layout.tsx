@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { publicSiteUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
+import "./library.css";
 
 const body = localFont({
   src: "../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2",

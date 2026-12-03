@@ -21,6 +21,8 @@ export const sections = [
   { label: "Amber’s picks", href: "#picks" },
 ] as const;
 
+export const libraryLink = { label: "Library", href: "/library" } as const;
+
 // Keep the original tracking URLs from brand/AFFILIATES.md, not the merchant redirects.
 export const affiliatePicks = [
   {
