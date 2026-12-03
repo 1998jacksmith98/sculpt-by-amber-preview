@@ -511,6 +511,8 @@ h2 {
 }
 
 .class-location a {
+  display: inline-block;
+  padding-block: 3px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -615,8 +617,8 @@ h2 {
   max-width: 1120px;
 }
 
-.faq h2 {
-  max-width: 8ch;
+.faq h2 em {
+  display: block;
 }
 
 .faq-list {
@@ -734,6 +736,11 @@ h2 {
     align-items: start;
     flex-direction: column;
   }
+
+  .hero-seal {
+    left: auto;
+    right: -9px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -803,8 +810,6 @@ h2 {
   }
 
   .hero-seal {
-    left: auto;
-    right: -9px;
     bottom: 44px;
     width: 77px;
   }
@@ -834,8 +839,8 @@ h2 {
     display: none;
   }
 
-  .faq h2 {
-    max-width: none;
+  .faq h2 em {
+    display: inline;
   }
 
   .footer-main {
