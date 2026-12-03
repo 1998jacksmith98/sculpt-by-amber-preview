@@ -38,10 +38,10 @@ function LibrarySignIn({ invalid }: { invalid: boolean }) {
     <div className="wrap library-gate">
       <figure className="gate-cover">
         <Image
-          src="/images/amber-pilates-stretch.webp"
-          alt="Amber Warne holds a lunge in a Pilates studio"
+          src="/images/library/reformer-sign-in.webp"
+          alt="Amber Warne kneels on a Pilates reformer, holding a dumbbell and a strap"
           fill
-          sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 48vw, 600px"
+          sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1280px) 44vw, 570px"
           preload
         />
         <figcaption className="gate-cover-label">
