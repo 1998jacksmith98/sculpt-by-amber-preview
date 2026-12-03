@@ -676,11 +676,6 @@ h2 {
   font-size: clamp(53px, 5.1vw, 76px);
 }
 
-.affiliate-disclosure strong {
-  display: block;
-  color: var(--ink);
-}
-
 .picks-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

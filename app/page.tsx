@@ -211,10 +211,6 @@ export default function Home() {
             <div className="section-lead">
               <p className="eyebrow"><span className="section-index">04</span> Brand partners</p>
               <h2 id="picks-title">Amber’s <em>picks.</em></h2>
-              <p className="affiliate-disclosure">
-                <strong>Ad · Affiliate links</strong>
-                <span>Amber may earn a commission on qualifying purchases made through these links or with her codes.</span>
-              </p>
             </div>
             <ul className="picks-grid" role="list">
               {affiliatePicks.map(({ name, category, code, url }) => (
