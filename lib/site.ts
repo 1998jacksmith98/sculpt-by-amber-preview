@@ -1,0 +1,25 @@
+export const site = {
+  name: "Sculpt by Amber",
+  title: "Sculpt by Amber | Pilates Instructor in Beckenham",
+  description:
+    "Reformer Pilates in Beckenham with Amber Warne. See her class timetable, learn about mat Pilates or get in touch.",
+  email: "sculptbyamber@gmail.com",
+  instagram: "https://www.instagram.com/sculptbyamber/",
+  tiktok: "https://www.tiktok.com/@sculptbyamber",
+  timetable: "https://www.mindbodyonline.com/explore/fitness/instructors/amber-warne-de1a7728",
+  studio: {
+    name: "Everybody Reformer · Eden Park",
+    address: "325 Upper Elmers End Road, Beckenham BR3 3QP",
+    directions: "https://www.google.com/maps/search/?api=1&query=Everybody+Reformer+325+Upper+Elmers+End+Road+Beckenham+BR3+3QP",
+  },
+};
+
+export const sections = [
+  { label: "Classes", href: "#classes" },
+  { label: "Meet Amber", href: "#about" },
+  { label: "FAQs", href: "#faqs" },
+] as const;
+
+export function emailLink(subject?: string) {
+  return `mailto:${site.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ""}`;
+}

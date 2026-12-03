@@ -1,8 +1,27 @@
-# sculpt-by-amber-preview
+# Sculpt by Amber
 
-Halfpenny Digital content pack for Amber Warne (@sculptbyamber). Not a website. Start with `BRIEF.md`.
+A mobile-first website concept by Halfpenny Digital for Amber Warne, a Pilates instructor in Beckenham. The site introduces Amber, explains reformer and mat Pilates, and links visitors to her studio timetable or email.
 
-- `photos/` 25 clean originals by use (hero / about-me / training / action / lifestyle) + `photos/extras/` + `photos/shot-list.txt`
-- `videos/` 5 reels, original H.264 mp4 + `videos/videos.txt`
-- `brand/AFFILIATES.md` all affiliate links and codes; `brand/BRAND.md` colours, fonts, no-logo note
-- `reviews/REVIEWS.md` (none found)
+## Run locally
+
+Use Node.js 22+ and npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [localhost:43627](http://localhost:43627). No credentials or external services are required to run the site.
+
+```sh
+npm run lint
+npm run build
+npm run typecheck
+```
+
+## Content and launch
+
+- `lib/site.ts` holds the contact details and the live reformer timetable link. Visitors enquire directly with Amber for mat Pilates; the site does not assume a current mat venue, schedule or price.
+- `BRIEF.md`, `photos/`, `videos/`, `brand/` and `reviews/` retain the original content pack. Only the four selected web photos and the social card in `public/images/` are served by the site.
+- The site defaults to `noindex, nofollow`; Vercel Preview deployments stay that way even if `SITE_URL` is set. For the approved public launch, set `SITE_URL` to the canonical HTTPS origin in the Vercel Production environment and deploy again. That enables the canonical URL, sitemap and Pilates service structured data.
+- Before launch, confirm the mat schedule and approved copy and photography with Amber. There are no invented client reviews, prices or qualifications.
