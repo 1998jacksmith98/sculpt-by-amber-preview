@@ -1,0 +1,42 @@
+videos/ — Sculpt by Amber / Amber Warne
+Downloaded 3 Dec 2026 with yt-dlp, format “1” = Instagram's progressive MP4 (H.264 + AAC, 720×1280, 30 fps). NOT re-encoded, NOT trimmed, no scroll-scrub. The VP9 1080p DASH versions were deliberately not used, for iPhone/Safari compatibility.
+Every file was checked by pulling 6–10 still frames through the video and looking at them.
+
+training-session-01.mp4  — BEST FOR "COACHING A CLIENT"
+  Source: https://www.instagram.com/reel/DX9ZZIssBAz/ (posted 5 May 2026)
+  Length: 51.3 s, 720×1280 H.264, 5.7 MB
+  Shows: Amber teaching an older client (her caption says “Proof that age truly is just a number…”; on-screen text appears to say she is teaching her 88-year-old nana) on the reformer, then a standing arm sequence together. Coaching, cueing, hands-on correction.
+  Text overlay: LIGHT. One small, faint caption line near the top of frame for the whole reel (about “teaching my … year old nana Pilates”). Nothing over the people. Flag it, or crop the top if it bothers Jack.
+  Note: client is identifiable (an older woman, apparently family). Get Amber's OK before using her face on the site.
+
+training-session-02.mp4  — CLEAN, SOLO REFORMER FLOW
+  Source: https://www.instagram.com/reel/DXZzWDwDDZr/ (21 Apr 2026)
+  Length: 35.5 s, 720×1280 H.264, 4.4 MB
+  Shows: “Classical short box flow for beginners”, Amber on the short box with springs, white top, lemon trousers, marble studio.
+  Text overlay: NONE.
+
+training-session-03.mp4  — CLEAN, REFORMER CLASS PLAN
+  Source: https://www.instagram.com/reel/DbYvbrfMljB/ (29 Jul 2026)
+  Length: 57.9 s, 720×1280 H.264, 4.9 MB
+  Shows: “A few snippets of my class plan this week” hinge/row combo, then seated work, all-white outfit, marble studio.
+  Text overlay: NONE. Caption is marked #ad (Oner).
+
+training-session-04.mp4  — CLEAN, SHORT AND SLOW
+  Source: https://www.instagram.com/reel/DdReyEgsatN/ (14 Sep 2026)
+  Length: 14.5 s, 720×1280 H.264, 1.5 MB
+  Shows: “come train with me”: Amber in grey, standing intro, then reformer lunges and standing flow. Good as a hero background loop.
+  Text overlay: NONE. Caption is marked AD (Oner).
+
+training-session-05.mp4  — CLASS WITH A CLIENT, CAPTIONED
+  Source: https://www.instagram.com/reel/DbvHaQ_sKHA/ (7 Aug 2026)
+  Length: 68.5 s, 720×1280 H.264, 7.5 MB
+  Shows: Same older client as 01, a longer session: she demonstrates, then both do reformer work; ends with a standing arm sequence.
+  Text overlay: MODERATE. Small white captions at points (e.g. “teaching my 88 year old nana pilates”, a joke line near the bottom). Use only if 01 doesn't suit.
+
+NOT INCLUDED (checked, rejected)
+- DeRQKI2MKZt (19 s, “A client asked me if I ever practise my own class plans…”) — captions over the whole reel.
+- DZ7xXGsMc1z (41.9 s, mermaid variations) — clean footage but a numbered exercise label on screen throughout.
+- DdHN2d4sfZZ (20 s, group class from behind) — caption text across the top; group class shot from the back of the room.
+- DXpR8W3DJez (10.4 s) — a night-out clip with captions; not training.
+- Dd4G7TdsL2O / DdzA0OYs3nK (home workouts) — downloaded, not used: home setting, not her studio. Available if wanted.
+- The carousel video slides in DcJahSfjGTt, Dd9PBhFjDoV, Ddtv6ZNjAEZ, DaA6iNcjBkb, DXr2RHllBXB, DYPn0nWjDU6 and DcG2KyaDKGe are short clean clips of her class plans / mat sequences (not downloaded; their cover frames are in photos/ as 720×960 stills).

@@ -1,0 +1,326 @@
+photos/shot-list.txt — Sculpt by Amber / Amber Warne
+Built 3 Dec 2026 (Europe/London). Source: signed-in survey by Jack, then per-slide download from instagram.com/p/<code>/media/?size=l (Instagram's largest still for each slide).
+Post dates are decoded from the Instagram shortcode and are accurate to the day (UTC).
+
+TEXT OVERLAY KEY
+- Every file in photos/ and photos/extras/ was inspected by eye and has NO typography overlay (no quote graphics, no AD captions, no overlay logos).
+- Skipped for overlay: slides 1–2 of DcG2KyaDKGe (small caption text on the split photos), the pinned rear shots with the white overlay logo (not in the shortcode list I was given), and any quote/typography graphics.
+- “ONER” lettering visible in hero-05 / about-me-02 / extras is the real sign inside Oner Active HQ, not an overlay. It is a third-party brand in frame: Jack should check Oner is happy with it on her site.
+- “VIDEO COVER FRAME” = the still Instagram supplies for a video slide inside a carousel. It is clean but only 720 × 960, so use it small (cards, thumbnails), not as a full-bleed hero.
+
+FACE NOTE: many of her studio shots are mirror selfies with the phone covering part of her face. Where the face is clearly visible I've said so.
+Not included on purpose: bikini/swimwear shots (e.g. the black-bikini slide DZISPYhMNbh in DZISR_KjGSy, and the beach/mirror slides in DY2elJ1jMRs), the multi-photo screenshot grid (slide DYfE0xRgHx0 in DYfFCZbjObN), and photos with other people clearly identifiable.
+
+========================================================================
+photos/ — HERO OPTIONS — 5 files
+========================================================================
+photos/hero-01-green-set-portrait-DTfFwS_jIQx.jpg
+  Suggested use: hero
+  Source: https://www.instagram.com/p/DTfFwS_jIQx/ (posted 14 Jan 2026)
+  Caption starts: “sculptbyamber  AD | Good morning🫶🏼✨ Here is this weekends schedule:  Friday Mat Pilates @studiomoonyoga 7:00am Sunday Re”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Looking back over her shoulder in a sage-green matching set, glass and rock-wall studio behind. Her best portrait in the set; probably the pinned green-set post (not confirmed).
+  Text overlay: NONE
+
+photos/hero-02-green-set-mirror-selfie-DYFKe7zDERb.jpg
+  Suggested use: hero
+  Source: https://www.instagram.com/p/DYFR0ucjAFY/ (posted 08 May 2026) — slide shortcode DYFKe7zDERb
+  Caption starts: “sculptbyamber  pov its Friday 7am  always in @oneractive ofc you can use my discount code sculptbyamber for money off at”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Mirror selfie in the same sage-green set against the dark rock wall, face visible, warm light.
+  Text overlay: NONE
+
+photos/hero-03-green-set-lunge-stretch-Ddl_qMDguqy.jpg
+  Suggested use: hero
+  Source: https://www.instagram.com/p/Ddl_qMDguqy/ (posted 22 Sep 2026)
+  Caption starts: “sculptbyamber  one from the archives 😌   my all time favourite colour way @oneractive dark khaki you can shop with code ”
+  Dimensions: 1080 × 1444 px, JPEG (photo)
+  What it shows: Low lunge with a back-leg stretch in dark-khaki set against the rock wall; looks to camera. Full-body and active.
+  Text overlay: NONE
+
+photos/hero-04-track-sunglasses-closeup-DbBXfZCME4_.jpg
+  Suggested use: hero
+  Source: https://www.instagram.com/p/DbBXwizDE22/ (posted 20 Jul 2026) — slide shortcode DbBXfZCME4_
+  Caption starts: “sculptbyamber  a cute fit makes me faster I promise x   pictured above  @hystride speed pro sunglasses in butter yellow ”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Close crop on a running track, sports sunglasses, hair pulled back, blue sky. Bright and sporty.
+  Text overlay: NONE
+
+photos/hero-05-oner-hq-white-set-pose-DcOVKHfjA0w.jpg
+  Suggested use: hero
+  Source: https://www.instagram.com/p/DcOVKHfjA0w/ (posted 19 Aug 2026)
+  Caption starts: “sculptbyamber  this is my idea of a very nice day out   spent the morning @oneractive HQ with the girlies @edenb.fit @sc”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Seated on a counter, arm stretched up, white set, smiling, at Oner Active HQ. The “ONER” sign is part of the building (not a graphic overlay).
+  Text overlay: NONE
+
+========================================================================
+photos/ — ABOUT-ME / BIO — 5 files
+========================================================================
+photos/about-me-01-studio-pink-top-selfie-DYfE0xmgkLR.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DYfFCZbjObN/ (posted 18 May 2026) — slide shortcode DYfE0xmgkLR
+  Caption starts: “sculptbyamber  All peach everythanggggg   coming wednesday may 20th set your alarms  dc: sculptbyamber   #oneractive #pi”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Mirror selfie in the Pilates studio, peach top and grey shorts, reformers behind. Face visible.
+  Text overlay: NONE
+
+photos/about-me-02-oner-sofa-blue-set-DcOU4z_s36q.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DcOVKHfjA0w/ (posted 19 Aug 2026) — slide shortcode DcOU4z_s36q
+  Caption starts: “sculptbyamber  this is my idea of a very nice day out   spent the morning @oneractive HQ with the girlies @edenb.fit @sc”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Seated on a sofa in a pale-blue set, smiling. “ONER” letters on the shelf behind are a real sign.
+  Text overlay: NONE
+
+photos/about-me-03-pink-set-street-DclbKLaMPPY.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DclbfwTDAAD/ (posted 28 Aug 2026) — slide shortcode DclbKLaMPPY
+  Caption starts: “sculptbyamber  coffee date?☕️  AD | wearing new @oneractive launching September 3rd 💗💗 code sculptbyamber for money off ”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Standing in a pink co-ord with a bag, shading her eyes in the sun. Relaxed, off-duty look.
+  Text overlay: NONE
+
+photos/about-me-04-mist-blue-bodysuit-studio-DcBeUR3sEJ0.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DcBeUR3sEJ0/ (posted 14 Aug 2026)
+  Caption starts: “sculptbyamber  AD | Hi, i liked my outfit xx  Mist blue may be my favourite colour yet🙂‍↔️🙂‍↔️ wearing the softmotion st”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Studio mirror selfie in a mist-blue bodysuit, reformers and orange wall behind. Phone covers part of her face.
+  Text overlay: NONE
+
+photos/about-me-05-pink-set-studio-selfie-Dfrx6SVMdwo.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DfryNm0DCN8/ (posted 13 Nov 2026) — slide shortcode Dfrx6SVMdwo
+  Caption starts: “sculptbyamber  AD THE ONERACTIVE BLACKFRIDAY SALE IS COMING PEOPLE 18/11 🚨🚨  I thought’d share some of my favourite outf”
+  Dimensions: 1080 × 1308 px, JPEG (photo)
+  What it shows: Studio mirror selfie in a pink set, reformers behind. Phone covers part of her face.
+  Text overlay: NONE
+
+========================================================================
+photos/ — TRAINING (mat + reformer Pilates) — 8 files
+========================================================================
+photos/training-01-mat-studio-maroon-set-DYFR0ucjAFY.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYFR0ucjAFY/ (posted 08 May 2026)
+  Caption starts: “sculptbyamber  pov its Friday 7am  always in @oneractive ofc you can use my discount code sculptbyamber for money off at”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Mirror selfie in the dark mat-Pilates room (black mats, Pilates rings, rock wall, plants). Shows the mat studio set-up. Phone covers her face.
+  Text overlay: NONE
+
+photos/training-02-mat-studio-lilac-set-DYFKet7DO8t.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYFR0ucjAFY/ (posted 08 May 2026) — slide shortcode DYFKet7DO8t
+  Caption starts: “sculptbyamber  pov its Friday 7am  always in @oneractive ofc you can use my discount code sculptbyamber for money off at”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Same mat room, lilac set, reflected in the mirror. Phone covers part of her face.
+  Text overlay: NONE
+
+photos/training-03-mat-studio-sage-set-DYFKe2zDOw6.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYFR0ucjAFY/ (posted 08 May 2026) — slide shortcode DYFKe2zDOw6
+  Caption starts: “sculptbyamber  pov its Friday 7am  always in @oneractive ofc you can use my discount code sculptbyamber for money off at”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Same mat room, light-sage set. Phone covers part of her face.
+  Text overlay: NONE
+
+photos/training-04-reformer-studio-yellow-set-Dfrx58BM-Iu.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DfryNm0DCN8/ (posted 13 Nov 2026) — slide shortcode Dfrx58BM-Iu
+  Caption starts: “sculptbyamber  AD THE ONERACTIVE BLACKFRIDAY SALE IS COMING PEOPLE 18/11 🚨🚨  I thought’d share some of my favourite outf”
+  Dimensions: 1080 × 1308 px, JPEG (photo)
+  What it shows: Reformer studio (orange wall, reformers and balls behind), lemon set, face visible.
+  Text overlay: NONE
+
+photos/training-05-reformer-studio-peach-top-DYfFCZbjObN.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYfFCZbjObN/ (posted 18 May 2026)
+  Caption starts: “sculptbyamber  All peach everythanggggg   coming wednesday may 20th set your alarms  dc: sculptbyamber   #oneractive #pi”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Seated on a reformer in peach top and grey shorts; Pilates ring and reformers behind. Phone covers part of her face.
+  Text overlay: NONE
+
+photos/training-06-reformer-side-plank-weight-DcJahSfjGTt.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DcJahSfjGTt/ (posted 17 Aug 2026)
+  Caption starts: “sculptbyamber  AD| Snippets of my class plan with the weights this week😮‍💨  @oneractive dc sculptbyamber   #reformer #re”
+  Dimensions: 720 × 960 px, JPEG (first slide (720x960; slide may be a video cover))
+  What it shows: Reformer side plank with a hand weight in a pale-blue set. VIDEO COVER FRAME, 720x960 (see note).
+  Text overlay: NONE
+
+photos/training-07-reformer-kneeling-cable-DYPns9oDMNd.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYPn0nWjDU6/ (posted 12 May 2026) — slide shortcode DYPns9oDMNd
+  Caption starts: “sculptbyamber  some class plan inspiration to start your week!!!❤️  I am obsessed with this new collection wearing the U”
+  Dimensions: 720 × 960 px, JPEG (video cover frame)
+  What it shows: Kneeling on the reformer with a cable and a hand weight, red set. VIDEO COVER FRAME, 720x960.
+  Text overlay: NONE
+
+photos/training-08-reformer-lunge-split-DcG2FjMDNI4.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DcG2KyaDKGe/ (posted 16 Aug 2026) — slide shortcode DcG2FjMDNI4
+  Caption starts: “sculptbyamber  AD How I progressed to my full split ➡️  It took some timeeee but I am finally getting my splits back and”
+  Dimensions: 720 × 958 px, JPEG (video cover frame)
+  What it shows: Deep reformer lunge/split in a pale-blue set. VIDEO COVER FRAME, 720x960. Her “How I progressed to my full split” post; the first two slides of that post carry caption text, this slide has none.
+  Text overlay: NONE
+
+========================================================================
+photos/ — ACTION (tennis / running) — 3 files
+========================================================================
+photos/action-01-tennis-court-portrait-DY62gnMMkRj.jpg
+  Suggested use: action
+  Source: https://www.instagram.com/p/DY62jqUjDKe/ (posted 29 May 2026) — slide shortcode DY62gnMMkRj
+  Caption starts: “sculptbyamber  Pick up anything from the court drop? 🎾  The edit is live now on @oneractive code sculptbyamber  Pictured”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Tennis court, black skort and headband, sunglasses, racket and ball in hand.
+  Text overlay: NONE
+
+photos/action-02-tennis-court-seated-DY5MHVvsFCv.jpg
+  Suggested use: action
+  Source: https://www.instagram.com/p/DY5MVJejEu4/ (posted 28 May 2026) — slide shortcode DY5MHVvsFCv
+  Caption starts: “sculptbyamber  whatever you say, love 🎾  The court edit is live now on @oneractive code sculptbyamber  Pictured above: A”
+  Dimensions: 1080 × 1438 px, JPEG (photo)
+  What it shows: Sitting on the court with racket and tennis balls, neon trainers.
+  Text overlay: NONE
+
+photos/action-03-running-track-seated-DbBXwizDE22.jpg
+  Suggested use: action
+  Source: https://www.instagram.com/p/DbBXwizDE22/ (posted 20 Jul 2026)
+  Caption starts: “sculptbyamber  a cute fit makes me faster I promise x   pictured above  @hystride speed pro sunglasses in butter yellow ”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Sitting on a running track, sage set and neon trainers, sunglasses.
+  Text overlay: NONE
+
+========================================================================
+photos/ — LIFESTYLE (cafe + retreat) — 4 files
+========================================================================
+photos/lifestyle-01-coffee-date-pink-DclbfwTDAAD.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DclbfwTDAAD/ (posted 28 Aug 2026)
+  Caption starts: “sculptbyamber  coffee date?☕️  AD | wearing new @oneractive launching September 3rd 💗💗 code sculptbyamber for money off ”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Café table, pink co-ord, iced coffee, flowers behind.
+  Text overlay: NONE
+
+photos/lifestyle-02-retreat-trail-run-DY2eezwsb9k.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2eezwsb9k
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: On a dirt trail at the OSL Pilates retreat (location not stated in captions), neon vest and grey shorts, hands on head.
+  Text overlay: NONE
+
+photos/lifestyle-03-retreat-poolside-pilates-DY2ef0psIAo.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2ef0psIAo
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Mat Pilates bird-dog on a deck beside an infinity pool, retreat setting, trees behind.
+  Text overlay: NONE
+
+photos/lifestyle-04-retreat-pool-class-DY2ehFIDNc_.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2ehFIDNc_
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 720 × 960 px, JPEG (video cover frame)
+  What it shows: Outdoor pool-side retreat class, with her helping a guest with a Pilates ring.
+  Text overlay: NONE
+
+========================================================================
+photos/extras/ — alternates — 12 files
+========================================================================
+photos/extras/extra-about-me-green-set-mirror-Dfrx6g-sXuo.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DfryNm0DCN8/ (posted 13 Nov 2026) — slide shortcode Dfrx6g-sXuo
+  Caption starts: “sculptbyamber  AD THE ONERACTIVE BLACKFRIDAY SALE IS COMING PEOPLE 18/11 🚨🚨  I thought’d share some of my favourite outf”
+  Dimensions: 1080 × 1308 px, JPEG (photo)
+  What it shows: Mirror selfie, sage set, rock wall (near-duplicate of hero-02).
+  Text overlay: NONE
+
+photos/extras/extra-training-reformer-blue-set-Dfrx6RSseBV.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DfryNm0DCN8/ (posted 13 Nov 2026) — slide shortcode Dfrx6RSseBV
+  Caption starts: “sculptbyamber  AD THE ONERACTIVE BLACKFRIDAY SALE IS COMING PEOPLE 18/11 🚨🚨  I thought’d share some of my favourite outf”
+  Dimensions: 1080 × 1308 px, JPEG (photo)
+  What it shows: Studio selfie in a blue long-sleeve set, reformers behind. Phone covers her face.
+  Text overlay: NONE
+
+photos/extras/extra-training-mat-studio-empty-DYFKelDjAgf.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DYFR0ucjAFY/ (posted 08 May 2026) — slide shortcode DYFKelDjAgf
+  Caption starts: “sculptbyamber  pov its Friday 7am  always in @oneractive ofc you can use my discount code sculptbyamber for money off at”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: The mat room with nobody in it: black mats, Pilates rings, plants, mirror. Good for a studio/space shot.
+  Text overlay: NONE
+
+photos/extras/extra-training-reformer-lunge-weights-DcJaeAtDKNb.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DcJahSfjGTt/ (posted 17 Aug 2026) — slide shortcode DcJaeAtDKNb
+  Caption starts: “sculptbyamber  AD| Snippets of my class plan with the weights this week😮‍💨  @oneractive dc sculptbyamber   #reformer #re”
+  Dimensions: 720 × 960 px, JPEG (video cover frame)
+  What it shows: Reformer lunge with weights, pale-blue set. VIDEO COVER FRAME, 720x960.
+  Text overlay: NONE
+
+photos/extras/extra-training-reformer-ball-bridge-DXr2MjdgESQ.jpg
+  Suggested use: training
+  Source: https://www.instagram.com/p/DXr2RHllBXB/ (posted 28 Apr 2026) — slide shortcode DXr2MjdgESQ
+  Caption starts: “sculptbyamber  supine series with the ball😮‍💨🫣  save this for your next class plan!  @oneractive code sculptbyamber  #re”
+  Dimensions: 720 × 960 px, JPEG (video cover frame)
+  What it shows: Ball bridge on a reformer, mauve set. VIDEO COVER FRAME, 720x960.
+  Text overlay: NONE
+
+photos/extras/extra-action-tennis-seated-DY5MHh2Mi7R.jpg
+  Suggested use: action
+  Source: https://www.instagram.com/p/DY5MVJejEu4/ (posted 28 May 2026) — slide shortcode DY5MHh2Mi7R
+  Caption starts: “sculptbyamber  whatever you say, love 🎾  The court edit is live now on @oneractive code sculptbyamber  Pictured above: A”
+  Dimensions: 1080 × 1438 px, JPEG (photo)
+  What it shows: Second tennis court seated pose.
+  Text overlay: NONE
+
+photos/extras/extra-action-tennis-close-DY62auJMAk0.jpg
+  Suggested use: action
+  Source: https://www.instagram.com/p/DY62jqUjDKe/ (posted 29 May 2026) — slide shortcode DY62auJMAk0
+  Caption starts: “sculptbyamber  Pick up anything from the court drop? 🎾  The edit is live now on @oneractive code sculptbyamber  Pictured”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Tennis court, black set, adjusting top, sunglasses.
+  Text overlay: NONE
+
+photos/extras/extra-lifestyle-retreat-trail-back-DY2egUesj_f.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2egUesj_f
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Walking away down a dirt trail at the retreat.
+  Text overlay: NONE
+
+photos/extras/extra-lifestyle-retreat-studio-back-DY2eftKjDoJ.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2eftKjDoJ
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 720 × 960 px, JPEG (video cover frame)
+  What it shows: Rear view kneeling on a mat in a timber retreat studio. VIDEO COVER FRAME, 720x960.
+  Text overlay: NONE
+
+photos/extras/extra-lifestyle-retreat-long-table-DY2ef22MDiE.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2ef22MDiE
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 1080 × 1439 px, JPEG (photo)
+  What it shows: Retreat long table under lanterns, no people. Background / scenery.
+  Text overlay: NONE
+
+photos/extras/extra-lifestyle-boat-aw-tote-DY2efY_MUqU.jpg
+  Suggested use: lifestyle
+  Source: https://www.instagram.com/p/DY2elJ1jMRs/ (posted 27 May 2026) — slide shortcode DY2efY_MUqU
+  Caption starts: “sculptbyamber  a very much needed reset with @oursuitelifetrips 🫶🏼  @oneractive code sculptbyamber  #pilates #pilatesret”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Relaxing on a boat in white, canvas tote monogrammed “AW”.
+  Text overlay: NONE
+
+photos/extras/extra-about-me-oner-sofa-alt-DcOU49Fsh54.jpg
+  Suggested use: about-me
+  Source: https://www.instagram.com/p/DcOVKHfjA0w/ (posted 19 Aug 2026) — slide shortcode DcOU49Fsh54
+  Caption starts: “sculptbyamber  this is my idea of a very nice day out   spent the morning @oneractive HQ with the girlies @edenb.fit @sc”
+  Dimensions: 1080 × 1440 px, JPEG (photo)
+  What it shows: Alternate pose on the Oner sofa.
+  Text overlay: NONE
