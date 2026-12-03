@@ -230,13 +230,28 @@
 }
 
 .clip-video {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background: #242f26;
+}
+
+.clip-video-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: -18px;
+  background-position: center 62%;
+  background-size: cover;
+  filter: blur(18px) brightness(.42) saturate(.72);
 }
 
 .clip-video video {
   display: block;
-  width: 100%;
-  aspect-ratio: 1.44;
+  width: auto;
+  max-width: 100%;
+  height: clamp(330px, 33vw, 460px);
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
   background: #242f26;
   object-fit: contain;
   color: var(--paper);
@@ -407,7 +422,6 @@
   }
 
   .clip-video video {
-    aspect-ratio: .95;
-    max-height: 550px;
+    height: clamp(330px, 105vw, 485px);
   }
 }

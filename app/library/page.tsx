@@ -84,6 +84,11 @@ function LibraryCollection({ active }: { active: LibraryClip }) {
       <div className="collection-grid">
         <section className="library-player" id="player" aria-labelledby="player-title">
           <div className="clip-video">
+            <div
+              className="clip-video-backdrop"
+              style={{ backgroundImage: `url("${clipPoster(active)}")` }}
+              aria-hidden="true"
+            />
             <video
               key={active.slug}
               src={`/library/media/${active.slug}`}
