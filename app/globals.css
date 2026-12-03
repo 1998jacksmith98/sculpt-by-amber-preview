@@ -814,6 +814,12 @@ h2 {
   }
 }
 
+@media (760px < width <= 900px) {
+  .pick-card h3 {
+    font-size: clamp(23px, 3vw, 27px);
+  }
+}
+
 @media (max-width: 760px) {
   :root {
     --gutter: 20px;
