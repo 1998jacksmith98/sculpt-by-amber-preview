@@ -37,9 +37,11 @@ const socialImage = {
   alt: "Amber Warne stretching in a Pilates studio",
 };
 
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
+
 export const metadata: Metadata = {
   metadataBase: publicSiteUrl ?? new URL(
-    process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:43627",
+    vercelHost ? `https://${vercelHost}` : "http://localhost:43627",
   ),
   title: site.title,
   description: site.description,
