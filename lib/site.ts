@@ -2,7 +2,7 @@ export const site = {
   name: "Sculpt by Amber",
   title: "Sculpt by Amber | Pilates Instructor in Beckenham",
   description:
-    "Reformer Pilates in Beckenham with Amber Warne. See her class timetable, learn about mat Pilates or get in touch.",
+    "I’m Amber Warne, a reformer and mat Pilates instructor in Beckenham. Explore my classes, check my timetable or get in touch.",
   email: "sculptbyamber@gmail.com",
   instagram: "https://www.instagram.com/sculptbyamber/",
   tiktok: "https://www.tiktok.com/@sculptbyamber",
@@ -16,9 +16,9 @@ export const site = {
 
 export const sections = [
   { label: "Classes", href: "#classes" },
-  { label: "Meet Amber", href: "#about" },
+  { label: "About me", href: "#about" },
   { label: "FAQs", href: "#faqs" },
-  { label: "Amber’s picks", href: "#picks" },
+  { label: "My picks", href: "#picks" },
 ] as const;
 
 export const libraryLink = { label: "Library", href: "/library" } as const;

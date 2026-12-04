@@ -12,7 +12,7 @@ import { signInToLibrary, signOutOfLibrary } from "./actions";
 
 export const metadata: Metadata = {
   title: "The Online Studio | Sculpt by Amber",
-  description: "A preview of Amber Warne’s on-demand Pilates video library.",
+  description: "I’m Amber Warne. Sign in to preview my on-demand Pilates library and watch short reformer clips.",
   robots: { index: false, follow: false },
 };
 
@@ -39,7 +39,7 @@ function LibrarySignIn({ invalid }: { invalid: boolean }) {
       <figure className="gate-cover">
         <Image
           src="/images/library/reformer-sign-in.webp"
-          alt="Amber Warne kneels on a Pilates reformer, holding a dumbbell and a strap"
+          alt="Kneeling on a Pilates reformer with a dumbbell and a strap"
           fill
           sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1280px) 44vw, 570px"
           preload
@@ -53,7 +53,7 @@ function LibrarySignIn({ invalid }: { invalid: boolean }) {
       <section className="gate-panel" aria-labelledby="gate-title">
         <p className="eyebrow library-kicker"><LockKeyhole aria-hidden="true" size={15} /> Member sign-in</p>
         <h1 id="gate-title">Your online <em>studio.</em></h1>
-        <p className="library-intro">Sign in to browse Amber’s Pilates videos and see how the on-demand library works.</p>
+        <p className="library-intro">Sign in for a first look at my on-demand Pilates library.</p>
         <form action={signInToLibrary} className="gate-form">
           {invalid && <p className="gate-error" id="gate-error" role="alert">That username or password wasn’t recognised. Please try again.</p>}
           <label htmlFor="library-username">Username</label>
@@ -78,7 +78,7 @@ function LibraryCollection({ active }: { active: LibraryClip }) {
       <div className="collection-intro">
         <p className="eyebrow library-kicker"><CirclePlay aria-hidden="true" size={17} /> The online studio</p>
         <h1>The movement <em>library.</em></h1>
-        <p className="library-intro">Three short studio clips to show how members could browse and watch Amber’s on-demand classes.</p>
+        <p className="library-intro">I’ve picked three short studio clips to give you a feel for my on-demand classes.</p>
       </div>
 
       <div className="collection-grid">

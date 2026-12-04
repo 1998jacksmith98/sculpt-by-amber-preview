@@ -11,7 +11,7 @@ import { affiliatePicks, emailLink, libraryLink, sections, site } from "@/lib/si
 const faqs = [
   {
     question: "Can I come if I’ve never done Pilates?",
-    answer: "Yes. Look for a beginner-friendly session, and let your instructor know it’s your first time. If you’re unsure which class to pick, email Amber and she can point you in the right direction.",
+    answer: "Yes. Look for a beginner-friendly session and let me know it’s your first time. If you’re unsure which class to pick, email me and I can help you choose.",
   },
   {
     question: "What’s the difference between mat and reformer?",
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     question: "Where do I book and check prices?",
-    answer: "Use Amber’s Mindbody timetable for current reformer sessions and studio pricing. For mat Pilates or anything not shown on the timetable, email Amber directly.",
+    answer: "Check my Mindbody timetable for current reformer sessions and studio prices. If you’re interested in mat Pilates or can’t find what you’re looking for, email me.",
   },
 ];
 
@@ -66,7 +66,7 @@ function LibraryTeaser() {
       <div className="library-feature-copy section-lead">
         <p className="eyebrow"><span className="section-index">03</span> The online studio</p>
         <h2 id="online-title">Pilates on <em>your time.</em></h2>
-        <p>Make space for movement wherever you are. Preview Amber’s on-demand video library, with short reformer demos and a look at how she puts a class together.</p>
+        <p>Take a look inside my on-demand library. I’ve shared a few short reformer demos and a look at how I put a class together.</p>
         <Link className={`${buttonVariants()} pill`} href={libraryLink.href} prefetch={false}>
           Explore the library <ArrowUpRight aria-hidden="true" />
         </Link>
@@ -74,7 +74,7 @@ function LibraryTeaser() {
       <div className="library-feature-photo">
         <Image
           src="/images/library/reformer-class-plan.webp"
-          alt="Amber demonstrates a seated exercise on the reformer"
+          alt="Seated exercise on a Pilates reformer"
           fill
           sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 46vw, 550px"
         />
@@ -97,13 +97,13 @@ export default function Home() {
           <div className="hero-copy">
             <p className="eyebrow hero-location"><MapPin aria-hidden="true" size={15} /> Beckenham, South London</p>
             <h1 id="hero-title">Move with <em>intention.</em></h1>
-            <p className="hero-intro">Reformer and mat Pilates with Amber Warne. Find your footing, build strength and make time to move.</p>
+            <p className="hero-intro">I’m Amber Warne. I teach reformer and mat Pilates to help you build strength and make time to move.</p>
             <div className="hero-actions">
               <a className={`${buttonVariants()} pill`} href="#classes">
                 Explore classes <ArrowDown aria-hidden="true" />
               </a>
               <a className="text-link" href="#about">
-                Meet Amber <ArrowUpRight aria-hidden="true" size={16} />
+                About me <ArrowUpRight aria-hidden="true" size={16} />
               </a>
             </div>
           </div>
@@ -111,7 +111,7 @@ export default function Home() {
             <div className="hero-image">
               <Image
                 src="/images/amber-pilates-stretch.webp"
-                alt="Amber Warne holds a low lunge stretch in a stone-walled Pilates studio"
+                alt="Low lunge stretch in a stone-walled Pilates studio"
                 fill
                 sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1280px) 50vw, 650px"
                 preload
@@ -142,14 +142,14 @@ export default function Home() {
           <div className="section-lead">
             <p className="eyebrow"><span className="section-index">01</span> The classes</p>
             <h2 id="classes-title">Find your <em>flow.</em></h2>
-            <p>Two ways to practise Pilates. Find the one that feels right for you.</p>
+            <p>I teach two styles of Pilates. Here’s what to expect from each.</p>
           </div>
           <div className="class-grid">
             <article className="class-card">
               <div className="class-photo reformer-photo">
                 <Image
                   src="/images/reformer-pilates.webp"
-                  alt="Amber holding a lunge on a Pilates reformer"
+                  alt="Lunge on a Pilates reformer"
                   fill
                   sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1200px) 46vw, 540px"
                 />
@@ -157,7 +157,7 @@ export default function Home() {
               </div>
               <div className="class-content">
                 <h3>Reformer Pilates</h3>
-                <p>Work with the carriage and springs to build strength, challenge your balance and find more control in each movement.</p>
+                <p>In my reformer classes, we use the carriage and springs to build strength, work on balance and practise moving with control.</p>
                 <div className="class-location">
                   <MapPin aria-hidden="true" size={17} />
                   <div>
@@ -165,7 +165,7 @@ export default function Home() {
                     <a href={site.studio.directions}>{site.studio.address} <ArrowUpRight aria-hidden="true" size={13} /></a>
                   </div>
                 </div>
-                <a className="card-link" href={site.timetable}>See Amber’s reformer timetable <ArrowUpRight aria-hidden="true" /></a>
+                <a className="card-link" href={site.timetable}>See my reformer timetable <ArrowUpRight aria-hidden="true" /></a>
               </div>
             </article>
             <article className="class-card">
@@ -180,11 +180,11 @@ export default function Home() {
               </div>
               <div className="class-content">
                 <h3>Mat Pilates</h3>
-                <p>Use your breath and body weight to work on strength and control, one movement at a time.</p>
+                <p>On the mat, I’ll guide you through movements that use your breath and body weight to build strength and control.</p>
                 <div className="class-location">
                   <Mail aria-hidden="true" size={17} />
                   <div>
-                    <strong>Ask Amber about mat sessions</strong>
+                    <strong>Ask me about mat sessions</strong>
                     <span>Get the latest on dates and availability.</span>
                   </div>
                 </div>
@@ -209,11 +209,11 @@ export default function Home() {
             </figure>
             <div className="about-copy">
               <p className="eyebrow"><span className="section-index">02</span> The instructor</p>
-              <h2 id="about-title">Meet <em>Amber.</em></h2>
-              <p>Amber Warne is a Pilates instructor based in Beckenham, South London. She teaches reformer and mat Pilates, with a focus on building strength through controlled movement.</p>
-              <p>On Instagram, she shares snippets of class plans, short at-home routines and a look at life as a Pilates instructor.</p>
+              <h2 id="about-title">Hi, I’m <em>Amber.</em></h2>
+              <p>I’m a Pilates instructor based in Beckenham, South London. In my reformer and mat classes, I focus on building strength through controlled movement.</p>
+              <p>On Instagram, I share snippets from my class plans, short routines to try at home and a look at what goes into teaching Pilates.</p>
               <a className="text-link" href={site.instagram}>
-                Follow @sculptbyamber <ArrowUpRight size={17} aria-hidden="true" />
+                Follow me on Instagram <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </div>
             <Spark className="about-spark" />
@@ -242,14 +242,14 @@ export default function Home() {
           <div className="wrap picks-inner">
             <div className="section-lead">
               <p className="eyebrow"><span className="section-index">{showLibrary ? "05" : "04"}</span> Brand partners</p>
-              <h2 id="picks-title">Amber’s <em>picks.</em></h2>
+              <h2 id="picks-title">My <em>picks.</em></h2>
             </div>
             <ul className="picks-grid" role="list">
               {affiliatePicks.map(({ name, category, code, url }) => (
                 <li className="pick-card" key={name}>
                   <p className="eyebrow pick-category">{category}</p>
                   <h3>{name}</h3>
-                  <p className="pick-code">Code <code>{code}</code></p>
+                  <p className="pick-code">My code <code>{code}</code></p>
                   <a className="card-link" href={url} rel="sponsored">
                     Shop {name} <ArrowUpRight aria-hidden="true" />
                   </a>
@@ -264,14 +264,14 @@ export default function Home() {
             <div>
               <p className="eyebrow"><span className="section-index">{showLibrary ? "06" : "05"}</span> Take the next step</p>
               <h2 id="contact-title">See you <em>in class.</em></h2>
-              <p>Ready to book? Check the timetable. If you have a question first, send Amber a note.</p>
+              <p>Ready to book? Check my reformer timetable. If you have a question first, send me a note.</p>
             </div>
             <div className="contact-actions">
               <a className={`${buttonVariants()} pill`} href={site.timetable}>
-                See reformer timetable <ArrowUpRight aria-hidden="true" />
+                See my timetable <ArrowUpRight aria-hidden="true" />
               </a>
               <a className="text-link" href={emailLink("Pilates question")}>
-                Email Amber <ArrowRight aria-hidden="true" size={16} />
+                Email me <ArrowRight aria-hidden="true" size={16} />
               </a>
             </div>
           </div>
@@ -282,12 +282,12 @@ export default function Home() {
           <div className="footer-main">
             <div>
               <Wordmark />
-              <p>Pilates with Amber Warne · Beckenham</p>
+              <p>Reformer and mat Pilates · Beckenham</p>
             </div>
             <nav aria-label="Social and contact">
               <a href={site.instagram}>Instagram <ArrowUpRight aria-hidden="true" size={14} /></a>
               <a href={site.tiktok}>TikTok <ArrowUpRight aria-hidden="true" size={14} /></a>
-              <a href={emailLink()}>Email <ArrowUpRight aria-hidden="true" size={14} /></a>
+              <a href={emailLink()}>Email me <ArrowUpRight aria-hidden="true" size={14} /></a>
             </nav>
           </div>
           <div className="footer-credit">
